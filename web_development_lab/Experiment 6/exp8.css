@@ -1,0 +1,16 @@
+/* Body Styling */
+body{
+    font-family: 'Times New Roman', serif;
+    margin: 2px 19px;
+    background: white ;
+
+}
+/* Heading */
+h2 {
+    text-align: center;
+}
+/* Main Container */
+.container{
+    display: flex;
+    flex-direction: row;
+}
